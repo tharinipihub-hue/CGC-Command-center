@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST='{"components/sci/SciAnalysesTab.tsx -> @e965/xlsx":{"id":2105,"files":["static/chunks/c66d966b.2ba6f2bdd44bb33d.js","static/chunks/984.14894c24c6fa975d.js"]}}';

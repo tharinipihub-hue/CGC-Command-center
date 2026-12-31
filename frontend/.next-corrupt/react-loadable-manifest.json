@@ -1,0 +1,8 @@
+{
+  "components/sci/SciAnalysesTab.tsx -> @e965/xlsx": {
+    "id": "components/sci/SciAnalysesTab.tsx -> @e965/xlsx",
+    "files": [
+      "static/chunks/_app-pages-browser_node_modules_e965_xlsx_xlsx_mjs.js"
+    ]
+  }
+}

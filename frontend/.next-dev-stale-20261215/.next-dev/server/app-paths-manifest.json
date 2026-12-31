@@ -1,0 +1,6 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/kpi-demo/page": "app/kpi-demo/page.js",
+  "/dashboard-kpi-copy/page": "app/dashboard-kpi-copy/page.js",
+  "/page": "app/page.js"
+}

@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f3f6f9;
+  color: #0f172a;
+}
+
+.dashboard-chart-day:focus .dashboard-chart-focus-ring {
+  fill: #eff6ff;
+  stroke: #2563eb;
+}
+
+.dashboard-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 14px;
+}
+
+.dashboard-kpi-preview-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  width: 100%;
+  min-width: 0;
+}
+
+.dashboard-kpi-preview-group { display: block; width: 100%; min-width: 0; }
+.dashboard-kpi-preview-heading { display: flex; align-items: baseline; gap: 12px; margin-bottom: 12px; }
+.dashboard-kpi-preview-heading h3 { margin: 0; color: #334155; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.dashboard-kpi-preview-heading p { margin: 0; color: #64748b; font-size: 13px; }
+.dashboard-kpi-preview-grid { display: grid; grid-auto-flow: row; width: 100%; gap: 16px; min-width: 0; justify-content: stretch; justify-items: stretch; align-content: start; align-items: stretch; }
+.dashboard-kpi-preview-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.dashboard-kpi-preview-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.dashboard-kpi-preview-card { appearance: none; box-sizing: border-box; display: flex; width: 100%; max-width: none; min-width: 0; height: auto; flex: initial; flex-direction: column; align-items: flex-start; justify-self: stretch; gap: 10px; margin: 0; padding: 20px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; box-shadow: 0 1px 3px rgba(15, 23, 42, .05); color: inherit; font: inherit; text-align: left; cursor: pointer; transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+/* slds-replica.css applies button { width: fit-content !important; display: inline-flex !important; align-items/justify-content: center !important }. Override that global button preset only for these KPI cards. */
+html body button.dashboard-kpi-preview-card { display: flex !important; width: 100% !important; max-width: none !important; min-width: 0 !important; min-height: 0 !important; height: auto !important; flex: initial !important; flex-direction: column !important; align-items: flex-start !important; justify-content: flex-start !important; justify-self: stretch !important; margin: 0 !important; white-space: normal !important; text-align: left !important; }
+.dashboard-kpi-preview-card:hover { transform: translateY(-3px); border-color: #bfdbfe; box-shadow: 0 5px 12px rgba(15, 23, 42, .08), 0 16px 30px rgba(37, 99, 235, .10); }
+.dashboard-kpi-preview-card:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+.dashboard-kpi-preview-label { display: flex; width: auto; min-width: 0; align-items: center; justify-content: flex-start; gap: 10px; color: #475569; font-size: 14px; font-weight: 500; text-align: left; }
+.dashboard-kpi-preview-icon { display: grid; width: 36px; height: 36px; flex: 0 0 36px; place-items: center; border-radius: 10px; }
+.dashboard-kpi-preview-card strong { display: block; align-self: flex-start; margin: 0; color: #0f172a; font-size: 34px; font-weight: 700; line-height: 1.1; letter-spacing: -.04em; text-align: left; }
+.dashboard-kpi-preview-caption { display: block; align-self: flex-start; margin: 0; color: #64748b; font-size: 13px; line-height: 1.4; text-align: left; }
+.dashboard-kpi-preview-action { display: none; }
+@media (prefers-reduced-motion: reduce) { .dashboard-kpi-preview-card, .dashboard-kpi-preview-action { transition: none; } }
+
+@media (max-width: 900px) {
+  .dashboard-kpi-preview-grid-4, .dashboard-kpi-preview-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .dashboard-kpi-preview-grid-4, .dashboard-kpi-preview-grid-3 { grid-template-columns: minmax(0, 1fr); }
+  .dashboard-kpi-preview-heading { align-items: flex-start; flex-direction: column; gap: 4px; }
+}
+
+@media (max-width: 1100px) {
+  .dashboard-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-kpi-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .contacts-table {
+    min-width: 0 !important;
+    border-collapse: separate !important;
+    border-spacing: 0 10px !important;
+  }
+
+  .contacts-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  .contacts-table tbody {
+    display: grid;
+    gap: 10px;
+  }
+
+  .contacts-table tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 6px 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #fff;
+  }
+
+  .contacts-table tbody td {
+    min-width: 0;
+    padding: 8px !important;
+    overflow-wrap: anywhere;
+  }
+
+  .contacts-table tbody td::before {
+    display: block;
+    margin-bottom: 4px;
+    color: #64748b;
+    content: attr(data-label);
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+
+  .contacts-table tbody td:first-child,
+  .contacts-table tbody td:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .contacts-table tbody td:last-child {
+    text-align: left !important;
+  }
+}
