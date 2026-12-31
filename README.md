@@ -1,6 +1,6 @@
 # 🚀 Digital Client Nurturing Agent (SNS Workbench / n8n Workflow)
 
-An enterprise-grade, multi-channel client nurturing workflow engineered for **SNS Workbench** (n8n replica). It integrates **Groq Llama-3.3-70B**, cultural occasion intelligence, sector research, brand guardrails, and compliance governance.
+An enterprise-grade, multi-channel client nurturing workflow engineered for **SNS Workbench** (n8n replica). It integrates **Claude AI**, cultural occasion intelligence, sector research, brand guardrails, and compliance governance.
 
 ---
 
@@ -21,7 +21,7 @@ An enterprise-grade, multi-channel client nurturing workflow engineered for **SN
 1. Open your **SNS Workbench (n8n)** instance.
 2. In the top right corner of the Workflows list, click **"Import from File"** (or press `Ctrl+I` / `Cmd+I`).
 3. Select [`digital_clients_nurturing_agent_workflow.json`](./digital_clients_nurturing_agent_workflow.json).
-4. Configure your environment variable / Groq API Key:
+4. Configure your environment variable / Claude API Key:
    - Provide `GROQ_API_KEY` in n8n environment variables OR pass `groq_api_key` directly in the webhook payload.
 5. Click **"Save"** and toggle the workflow to **"Active"**.
 
@@ -43,7 +43,7 @@ Unlike a basic chat trigger that mixes generation and sending in a single uncont
   │                                    │
 [ Occasion & Industry Context ]     [ Dispatch Email & WhatsApp ]
   │                                    │
-[ Groq Llama-3.3-70B Synthesis ]    [ Return Dispatch Audit Receipt ]
+[ Claude AI Synthesis ]             [ Return Dispatch Audit Receipt ]
   │
 [ Brand Governance & HTML Builder ]
   │
@@ -209,7 +209,7 @@ The client nurturing agent has been enhanced with 12 enterprise-grade capabiliti
 8. **Human Handoff and Sales Follow-Up Tasks**: Actionable task queue (`#page-followup-tasks`) generated strictly from explicit client engagement signals (demo requests, scheduled follow-ups, reply notes). Opens and clicks are never treated as buying intent.
 9. **Campaign-to-Revenue Attribution**: Stable campaign-to-outcome tracker (`#page-attribution`) associating campaign IDs with downstream business milestones (`DEMO_BOOKED`, `OPPORTUNITY_CREATED`, `CONVERTED`).
 10. **Campaign Templates and Content Library**: Multi-category approved template repository (`#page-template-library`) with built-in versioning, duplication, draft loading, and category filters.
-11. **Integration Health Monitoring**: Real-time dependency telemetry matrix (`#page-health`) performing safe, non-destructive health checks across Workbench, Groq, Tavily, Apps Script, Google Sheets, Google Calendar, and Brevo without exposing secrets.
+11. **Integration Health Monitoring**: Real-time dependency telemetry matrix (`#page-health`) performing safe, non-destructive health checks across Workbench, Claude, Tavily, Apps Script, Google Sheets, Google Calendar, and Brevo without exposing secrets.
 12. **Automated Regression and E2E Test Suite**: In-browser deterministic test runner (`#page-regression-tests` and `run_local_regression_suite.js`) executing 12 test suites covering all platform capabilities with zero real marketing emails sent.
 
 ### Running Automated Regression Tests
